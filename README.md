@@ -1,8 +1,8 @@
-🚀 Intern Registration Form
+🚀 Intern Registration Form-
 A modern and responsive Intern Registration Form built using React + Vite.
 This project allows users to register by entering their details like Name, Email, Contact, etc., with a clean and attractive UI design.
 
-📌 Features
+📌 Features-
 ✅ User-friendly interface
 ✅ Large and colorful input fields
 ✅ Responsive design (works on mobile & desktop)
@@ -16,7 +16,7 @@ This project allows users to register by entering their details like Name, Email
 🎨 CSS3
 📦 npm
 
-🎯 Purpose of Project
+🎯 Purpose of Project-
 Understand React components
 Learn form handling
 Improve UI/UX design skills
